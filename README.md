@@ -107,6 +107,7 @@
 - ✨ [VTracer](https://www.visioncortex.org/vtracer) *(Browser, Windows, macOS, Linux)*
 - ✨ [CR8tracer](https://cr8software.net/tracer.html) *(Windows)*
 - 💵 [Vector Magic](https://vectormagic.com) *(Windows, macOS, Linux)*
+- 💵 [Useful Mint](https://usefulmint.com) *(Browser)*
 
 ## Animate
 
