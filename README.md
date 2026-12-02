@@ -197,6 +197,7 @@
 - ✨ [Quant-UX](https://quant-ux.com/) *(Windows, macOS, Linux)*
 - ⭐️ [Lunacy](https://icons8.com/lunacy) *(Windows, macOS, Linux)*
 - ⭐️ (🔒) [Figma](https://www.figma.com)  *(Browser, Windows, macOS)*
+- ⭐️ (🔒) [Kite](https://kite.new) *(Browser, Windows, macOS)*
 - 💵 [Sketch](https://www.sketch.com) *(macOS)*
 - 💵 [Origami Studio](https://origami.design) *(macOS)*
 - 💵 [Axure RP](https://www.axure.com) *(Windows, macOS)*
