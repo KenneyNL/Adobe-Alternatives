@@ -259,6 +259,7 @@
 
 - ⭐️ [XnView MP](https://www.xnview.com/en/xnviewmp) *(Windows, macOS, Linux)*
 - 💵 (⌛) [Eagle](https://en.eagle.cool/) *(Windows, macOS)*
+- 💵 (⌛) [Qingluan](https://qingluan.app/) *(Windows, macOS)*
 - 🔒 [Anchorpoint](https://www.anchorpoint.app) *(Windows, macOS)*
 
 ## Dreamweaver
