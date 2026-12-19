@@ -53,13 +53,17 @@
 - ✨ [MyPaint](https://mypaint.app) *(Windows, macOS, Linux)*
 - ✨ [Tux Paint](https://tuxpaint.org/) *(Windows, macOS, Linux)*
 - ✨ [Kleki](https://kleki.com/) *(Browser)*
+- ✨ [Drawpile](https://drawpile.net/) *(Windows, Browser)*
 - ⭐️ (🔒) [IbisPaint](https://ibispaint.com) *(Windows, Android, iOS)*
 - ⭐️ (💵) [Sketchbook](https://www.sketchbook.com) *(Windows, macOS, Android, iOS)*
+- ⭐️ (💵) [Heavypaint](https://www.heavypaint.com/) *(Browser, Android, iOS)*
 - ⭐️ [FireAlpaca](https://firealpaca.com) *(Windows, macOS, Linux)*
 - ⭐️ [MediBang](https://medibangpaint.com) *(Windows, macOS, Android)*
+- ⭐️ (🔒) [Magma](https://magma.com/) *(Browser)*
 - 💵 [Paintstorm](https://paintstormstudio.com/index.html) *(Windows, macOS, Linux, iOS)*
 - 💵 [Corel Painter](https://www.painterartist.com) *(Windows, macOS)*
 - 💵 [Rebelle](https://www.escapemotions.com/products/rebelle) *(Windows, macOS)*
+- 💵 [Kala Paint](https://kalapaint.app/) *(Windows, Linux)*
 - 💵 (🔒) [Clip Studio Paint](https://www.clipstudio.net) *(Windows, macOS, Android, iOS)*
 - 💵 [PaintTool SAI](https://www.systemax.jp/en/sai) *(Windows)*
 - 💵 [Procreate](https://procreate.com) *(iOS)*
@@ -68,6 +72,7 @@
 - 💵 [Infinite Studio](https://www.infinitestudio.art) *(Android, iOS)*
 - 💵 [Realistic Paint Studio](https://realisticpaint.com) *(Windows, macOS, iOS)*
 - 💵 [ArtRage](https://www.artrage.com/artrage) *(Windows, macOS, Android, iOS)*
+- 💵 [Moko](https://moko.art) *(Windows, macOS)*
 
 ### Pixel art
 
@@ -120,7 +125,9 @@
 - ✨ [Wick Editor](https://www.wickeditor.com) *(Browser)*
 - ✨ [Synfig](https://www.synfig.org) *(Windows, macOS, Linux)*
 - ✨ [Glaxnimate](https://glaxnimate.mattbas.org) *(Windows, macOS, Linux)*
+- ✨ [Drawpile](https://drawpile.net/) *(Windows, Browser)*
 - ⭐️ (🔒) [Linearity Move](https://www.linearity.io/move) *(macOS, iOS)*
+- ⭐️ (💵) [PaperPop](https://animation.creatureartteacher.com/) *(Browser)*
 - 💵 [CACANi](https://cacani.sg) *(Windows)*
 - 💵 [TVPaint](https://tvpaint.com) *(Windows, macOS, Linux, Android)*
 - 💵 [Toon Boom](https://www.toonboom.com) *(Windows, macOS, Linux)*
@@ -179,6 +186,7 @@
 - ✨ [Darktable](https://www.darktable.org) *(Windows, macOS, Linux)*
 - ✨ [digiKam](https://www.digikam.org) *(Windows, macOS, Linux)*
 - ✨ [RapidRAW](https://www.getrapidraw.com/) *(Windows, macOS, Linux)*
+- ⭐️ (💵) [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) *(Windows, macOS, Linux, iPadOS)*
 - 💵 (or 🔒) [Darkroom](https://darkroom.co) *(macOS, iOS)*
 - 💵 [Photomator](https://www.pixelmator.com/photomator/) *(macOS, iOS)*
 - 💵 [ON1 Photo RAW](https://www.on1.com) *(Windows, macOS)*
@@ -219,7 +227,7 @@
 - ⭐️ [PIKIMOV](https://pikimov.com/) *(Browser)*
 - ⭐️ [wide.video](https://wide.video) *(Browser)*
 - ⭐️ (💵) [HitFilm](https://fxhome.com/product/hitfilm) *(Windows, macOS, Linux)*
-- ⭐️ (💵) [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) *(Windows, macOS, Linux)*
+- ⭐️ (💵) [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) *(Windows, macOS, Linux, iPadOS)*
 - 💵 (or 🔒) [VEGAS Pro](https://www.vegascreativesoftware.com/us/vegas-pro)  *(Windows)*
 - 💵 [Final Cut Pro](https://www.apple.com/final-cut-pro) *(macOS, iOS)*
 - 🔒 [AVID Media Composer](https://www.avid.com/media-composer) *(Windows, macOS)*
