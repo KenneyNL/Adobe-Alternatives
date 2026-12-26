@@ -66,6 +66,7 @@
 - 💵 [Kala Paint](https://kalapaint.app/) *(Windows, Linux)*
 - 💵 (🔒) [Clip Studio Paint](https://www.clipstudio.net) *(Windows, macOS, Android, iOS)*
 - 💵 [PaintTool SAI](https://www.systemax.jp/en/sai) *(Windows)*
+- 💵 [Umoupen](https://umoupen.app/) *(Windows, macOS, Linux, iOS)*
 - 💵 [Procreate](https://procreate.com) *(iOS)*
 - 💵 [Linea Sketch](https://linea-app.com) *(iOS)*
 - 💵 [Artstudio Pro](https://apps.apple.com/us/app/artstudio-pro/id1244142051) *(iOS)*
@@ -128,12 +129,15 @@
 - ✨ [Drawpile](https://drawpile.net/) *(Windows, Browser)*
 - ⭐️ (🔒) [Linearity Move](https://www.linearity.io/move) *(macOS, iOS)*
 - ⭐️ (💵) [PaperPop](https://animation.creatureartteacher.com/) *(Browser)*
+- 💵 [Umoupen](https://umoupen.app/) *(Windows, macOS, Linux, iOS)*
+- 💵 [Callipeg](https://callipeg.com/) *(Windows, macOS, Linux, iOS, Android)*
 - 💵 [CACANi](https://cacani.sg) *(Windows)*
 - 💵 [TVPaint](https://tvpaint.com) *(Windows, macOS, Linux, Android)*
 - 💵 [Toon Boom](https://www.toonboom.com) *(Windows, macOS, Linux)*
 - 💵 [Clip Studio Paint](https://www.clipstudio.net) *(Windows, macOS)*
 - 💵 [Moho](https://moho.lostmarble.com) *(Windows, macOS)*
 - 💵 [Tumult Hype](https://tumult.com/hype) *(macOS)*
+- 💵[Procreate Dreams](https://procreate.com/dreams) *(iOS)*
 
 ### Honorable mentions
 
